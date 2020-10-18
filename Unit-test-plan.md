@@ -13,4 +13,25 @@
 - It should return -4 when the arguments are -4 and -5.
 - It should return 0.001 when the arguments are 0.01 and 0.001
 
+## Describe Max
+- It should return 3 when the arguments are 3 and 3.
+- It should return -5 when the arguments are -4 and -5.
+- It should return 0.01 when the arguments are 0.01 and 0.001
+
+## Describe Head
+- It should return 1 if the array is [1, 2, 3]
+- it should return 'hello' if the array is ['hello','Hi'}
+- It should return null if the array is empty
+
+## Describe Tail
+- It should return 3 if the array is [1, 2, 3]
+- it should return 'Hi' if the array is ['hello','Hi'}
+- It should return null if the array is empty
+
+## Describe Mid
+- It should return [2,3] when the array is [1,2,3,4].
+- It should return [2] when the array is [1,2,3].
+- It should return ["assignment"] when the array is ["team","assignment","three"].
+
+
  
